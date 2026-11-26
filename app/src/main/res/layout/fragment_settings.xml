@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pengaturan"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <RadioButton
+        android:id="@+id/rbTerbaru"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Urutkan terbaru lebih dahulu" />
+
+    <RadioButton
+        android:id="@+id/rbTerlama"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Urutkan terlama lebih dahulu" />
+
+    <TextView
+        android:id="@+id/tvIdentitas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="32dp" />
+
+</LinearLayout>

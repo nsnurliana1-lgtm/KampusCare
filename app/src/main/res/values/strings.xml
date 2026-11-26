@@ -1,0 +1,51 @@
+
+<resources>
+
+    <string name="app_name">KampusCare</string>
+
+    <string name="judul_aplikasi">KampusCare</string>
+    <string name="subjudul_aplikasi">Peduli dan laporkan masalah lingkungan kampus</string>
+    <string name="btn_tambah_laporan">Tambah Laporan</string>
+    <string name="btn_lihat_laporan">Lihat Laporan</string>
+    <string name="jumlah_laporan">Jumlah Laporan</string>
+
+    <string name="judul_form">Formulir Laporan</string>
+    <string name="label_judul">Judul Laporan</string>
+    <string name="hint_judul">Masukkan judul laporan</string>
+
+    <string name="label_kategori">Kategori</string>
+    <string name="hint_kategori">Pilih kategori laporan</string>
+
+    <string name="label_lokasi">Lokasi</string>
+    <string name="hint_lokasi">Masukkan lokasi kejadian</string>
+
+    <string name="label_deskripsi">Deskripsi</string>
+    <string name="hint_deskripsi">Jelaskan masalah yang ditemukan</string>
+
+    <string name="btn_simpan">Simpan Laporan</string>
+    <string name="btn_batal">Batal</string>
+    <string name="btn_edit">Edit Laporan</string>
+    <string name="btn_hapus">Hapus Laporan</string>
+
+    <string-array name="kategori_laporan">
+        <item>Penerangan</item>
+        <item>Kebersihan</item>
+        <item>Perabot</item>
+        <item>Jaringan</item>
+        <item>Lainnya</item>
+    </string-array>
+
+    <string name="judul_pengaturan">Pengaturan</string>
+    <string name="urut_terbaru">Urutkan terbaru lebih dahulu</string>
+    <string name="urut_terlama">Urutkan terlama lebih dahulu</string>
+
+    <string name="pesan_simpan">Laporan berhasil disimpan</string>
+    <string name="pesan_perbarui">Laporan berhasil diperbarui</string>
+    <string name="pesan_hapus">Laporan berhasil dihapus</string>
+    <string name="pesan_konfirmasi_hapus">Apakah Anda yakin ingin menghapus laporan ini?</string>
+    <string name="pesan_laporan_kosong">Belum ada laporan</string>
+    <string name="pesan_validasi_judul">Judul minimal 5 karakter</string>
+    <string name="pesan_validasi_lokasi">Lokasi minimal 3 karakter</string>
+    <string name="pesan_validasi_deskripsi">Deskripsi minimal 20 karakter</string>
+
+</resources>
